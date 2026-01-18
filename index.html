@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Energy | Platform Router</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff' stroke='none'%3E%3Cpath d='M13 2L3 14h9l-1 8 10-12h-9l1-8z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <button class="new-chat-btn" id="newChatBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+          <span>New chat</span>
+        </button>
+        <button class="sidebar-toggle" id="sidebarToggle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Platform Router Section -->
+      <div class="sidebar-section">
+        <div class="section-header">
+          <span>Platform Router</span>
+          <span class="platform-count">65</span>
+        </div>
+        
+        <div class="quick-integrations">
+          <button class="integration-btn salesforce" id="salesforceBtn">
+            <svg width="28" height="20" viewBox="0 0 50 34" fill="none">
+              <path d="M20.8 6.4c1.7-1.8 4.1-2.9 6.7-2.9 3.2 0 6.1 1.7 7.7 4.2 1.4-.6 2.9-.9 4.5-.9 6.1 0 11 4.9 11 11s-4.9 11-11 11c-.6 0-1.2-.1-1.8-.2-1.4 2.3-3.9 3.8-6.8 3.8-1.5 0-2.8-.4-4-1.1-1.5 2.6-4.3 4.4-7.5 4.4-3.8 0-7-2.4-8.2-5.8-.5.1-1 .1-1.5.1C4 30 0 26 0 21s4-9 9-9c.8 0 1.6.1 2.3.3 1.5-3.4 4.9-5.7 8.8-5.7.3 0 .5 0 .7.1v-.3z" fill="#00A1E0"/>
+            </svg>
+            <span>Salesforce</span>
+            <span class="status-dot"></span>
+          </button>
+          <button class="integration-btn slack" id="slackBtn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52z" fill="#E01E5A"/>
+              <path d="M6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313z" fill="#E01E5A"/>
+              <path d="M8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834z" fill="#36C5F0"/>
+              <path d="M8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312z" fill="#36C5F0"/>
+              <path d="M18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834z" fill="#2EB67D"/>
+              <path d="M17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312z" fill="#2EB67D"/>
+              <path d="M15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52z" fill="#ECB22E"/>
+              <path d="M15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z" fill="#ECB22E"/>
+            </svg>
+            <span>Slack</span>
+            <span class="status-dot"></span>
+          </button>
+          <button class="integration-btn aircall">
+            <svg width="20" height="20" viewBox="0 0 56 56" fill="none">
+              <rect width="56" height="56" rx="14" fill="#00BD95"/>
+              <path d="M28 12C23 12 19.5 13.5 17.5 16C15 19 14 23.5 15 29C16 34 19 39.5 23.5 44C25 45.5 26.5 46 28 46C29.5 46 31 45.5 32.5 44C37 39.5 40 34 41 29C42 23.5 41 19 38.5 16C36.5 13.5 33 12 28 12Z" fill="white"/>
+            </svg>
+            <span>Aircall</span>
+            <span class="status-dot"></span>
+          </button>
+          <button class="integration-btn tetra">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="3" width="7" height="7" rx="1.5" fill="#6366F1"/>
+              <rect x="14" y="3" width="7" height="7" rx="1.5" fill="#6366F1" opacity="0.7"/>
+              <rect x="3" y="14" width="7" height="7" rx="1.5" fill="#6366F1" opacity="0.7"/>
+              <rect x="14" y="14" width="7" height="7" rx="1.5" fill="#6366F1" opacity="0.4"/>
+            </svg>
+            <span>Tetra</span>
+            <span class="status-dot"></span>
+          </button>
+          <button class="integration-btn gdrive">
+            <img src="https://ssl.gstatic.com/images/branding/product/1x/drive_2020q4_48dp.png" alt="Google Drive" width="20" height="20">
+            <span>Google Drive</span>
+            <span class="status-dot"></span>
+          </button>
+        </div>
+
+        <button class="view-all-platforms" disabled title="Coming soon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7"/>
+            <rect x="14" y="3" width="7" height="7"/>
+            <rect x="14" y="14" width="7" height="7"/>
+            <rect x="3" y="14" width="7" height="7"/>
+          </svg>
+          <span>View all 65 platforms</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- MCP Tools Section -->
+      <div class="sidebar-section">
+        <div class="section-header">
+          <span>MCP Tools</span>
+          <span class="mcp-badge">Active</span>
+        </div>
+        <div class="mcp-tools-list">
+          <div class="mcp-tool">query_router</div>
+          <div class="mcp-tool">salesforce_query</div>
+          <div class="mcp-tool">salesforce_entry</div>
+          <div class="mcp-tool">salesforce_update</div>
+          <div class="mcp-tool">slack_send</div>
+          <div class="mcp-tool">slack_channel_list</div>
+          <div class="mcp-tool">slack_thread_reply</div>
+          <div class="mcp-tool">platform_status</div>
+          <div class="mcp-tool">sync_data</div>
+          <div class="mcp-tool">create_workflow</div>
+        </div>
+      </div>
+
+      <!-- Chat History -->
+      <div class="sidebar-section chat-history">
+        <div class="section-header">
+          <span>Recent chats</span>
+        </div>
+        <div class="chat-list">
+          <div class="chat-item active">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <span>Q4 Energy Report Analysis</span>
+          </div>
+          <div class="chat-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <span>Sync customer data to SF</span>
+          </div>
+          <div class="chat-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <span>Automate outage alerts</span>
+          </div>
+          <div class="chat-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <span>Platform inventory check</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- User Section -->
+      <div class="sidebar-footer">
+        <div class="user-section">
+          <div class="user-avatar">SE</div>
+          <span class="user-name">Smart Energy Admin</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="1"/>
+            <circle cx="19" cy="12" r="1"/>
+            <circle cx="5" cy="12" r="1"/>
+          </svg>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="main-header">
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+        <div class="model-selector">
+          <button class="model-btn" id="modelBtn">
+            <span>Smart Energy Router</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+        </div>
+        <div class="header-actions">
+          <button class="header-btn" id="shareBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/>
+              <polyline points="16 6 12 2 8 6"/>
+              <line x1="12" y1="2" x2="12" y2="15"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="chat-container" id="chatContainer">
+        <!-- Welcome Screen -->
+        <div class="welcome-screen" id="welcomeScreen">
+          <div class="welcome-logo">
+            <svg width="192" height="130" viewBox="0 0 96 65" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g clip-path="url(#clip0_welcome)">
+                <g clip-path="url(#clip1_welcome)">
+                  <path d="M34.6042 33.4282C30.965 33.4282 29.4101 36.6816 29.4101 39.0499C29.4101 41.3404 30.9501 43.0598 33.7101 43.0598C35.0045 43.1091 36.2769 42.7145 37.3163 41.9415L36.4671 40.4464C35.7362 40.9999 34.8453 41.3011 33.9284 41.3046C32.3316 41.3046 31.4375 40.4344 31.4375 38.9632H38.0938C38.3159 38.365 38.4313 37.7324 38.4347 37.0943C38.4347 34.8217 36.9007 33.4282 34.6042 33.4282ZM36.4282 37.4561H31.6438C31.9877 36.3228 32.7891 35.1955 34.4786 35.1955C35.6418 35.1955 36.4342 35.8713 36.4342 37.1511C36.4411 37.2527 36.4392 37.3548 36.4282 37.4561Z" fill="#101828"/>
+                  <path d="M45.5306 33.4282C45.0142 33.414 44.5007 33.5105 44.0247 33.7111C43.5486 33.9117 43.121 34.2119 42.7706 34.5914L42.9739 33.6674H40.9764L39.0298 42.8116H41.0422L42.1037 37.8299C42.4656 36.1105 43.6587 35.327 44.9385 35.327C46.2183 35.327 46.6579 36.0417 46.6579 36.9238C46.6543 37.1644 46.6252 37.404 46.5712 37.6385L45.4708 42.8116H47.4802L48.6165 37.5039C48.6881 37.188 48.7242 36.865 48.7242 36.5411C48.7242 34.717 47.4802 33.4282 45.5306 33.4282Z" fill="#101828"/>
+                  <path d="M55.2369 33.4282C51.6008 33.4282 50.0429 36.6816 50.0429 39.0499C50.0429 41.3404 51.5798 43.0598 54.3488 43.0598C55.6432 43.1091 56.9156 42.7145 57.9551 41.9415L57.1029 40.4464C56.3717 41.0017 55.4793 41.3031 54.5611 41.3046C52.9703 41.3046 52.0732 40.4344 52.0732 38.9632H58.7266C58.9511 38.3655 59.0676 37.7327 59.0704 37.0943C59.0704 34.8217 57.5334 33.4282 55.2369 33.4282ZM57.07 37.4651H52.2856C52.6324 36.3318 53.4338 35.2044 55.1233 35.2044C56.2865 35.2044 57.0789 35.8802 57.0789 37.1601C57.0806 37.2589 57.0766 37.3577 57.067 37.4561L57.07 37.4651Z" fill="#101828"/>
+                  <path d="M67.3265 33.6166C66.9539 33.4943 66.5645 33.4307 66.1723 33.4282C65.6565 33.4131 65.1434 33.5089 64.6678 33.709C64.1922 33.9092 63.7651 34.2091 63.4153 34.5884L63.6156 33.6615H61.6181L59.6715 42.8057H61.6869L62.7455 37.8239C63.1103 36.1075 64.2854 35.324 65.5802 35.324C66.0423 35.3148 66.4982 35.4316 66.8989 35.6619L67.3265 33.6166Z" fill="#101828"/>
+                  <path d="M75.6335 33.6734L75.3942 34.7649C74.8739 33.9665 73.944 33.4432 72.4548 33.4432C69.5333 33.4432 67.3086 35.8354 67.3086 38.8077C67.3086 41.0982 69.0699 42.8356 71.4949 42.8356C72.3246 42.8673 73.143 42.636 73.8333 42.1747L73.8124 42.2884C73.5134 43.7835 72.4757 44.9287 70.9029 44.9287C69.7102 44.9439 68.5505 44.5372 67.6285 43.7805L66.5999 45.4042C67.8292 46.3041 69.3232 46.7691 70.8461 46.7259C73.4147 46.7259 75.1819 45.0872 75.7919 42.2405L77.616 33.6854L75.6335 33.6734ZM71.7073 40.9547C71.395 40.9664 71.0838 40.9128 70.7934 40.7974C70.5031 40.682 70.24 40.5072 70.021 40.2843C69.8021 40.0614 69.6321 39.7953 69.5218 39.5029C69.4116 39.2105 69.3636 38.8984 69.3808 38.5864C69.3808 36.6487 70.6427 35.3121 72.4339 35.3121C73.8184 35.3121 74.7812 36.3108 74.7812 37.7312C74.7812 39.63 73.5134 40.9487 71.7073 40.9547Z" fill="#101828"/>
+                  <path d="M82.9745 38.9482L80.8574 33.6645H78.7373L81.6947 40.7484L77.4396 46.69H79.7301L88.8624 33.6645H86.5927L82.9745 38.9482Z" fill="#101828"/>
+                  <path d="M47.3726 26.141C47.531 24.7356 46.6639 23.7159 44.5258 23.363L43.874 23.2584C43.0905 23.1328 42.4685 22.9593 42.5553 22.158C42.621 21.536 43.2789 21.1652 44.3494 21.1652C45.3561 21.1823 46.3431 21.4473 47.223 21.9367L48.2816 20.4116C47.0999 19.7178 45.746 19.3726 44.3763 19.4159C42.1815 19.4159 40.7103 20.4386 40.489 22.2536C40.3245 23.6949 41.2336 24.7356 43.2938 25.0286L43.9816 25.1362C44.9654 25.2858 45.387 25.6207 45.3272 26.1649C45.2525 26.8437 44.5468 27.2833 43.2849 27.2833C42.2097 27.2885 41.1613 26.9477 40.2946 26.3114L39.1942 27.8065C40.4053 28.6241 41.8356 29.0557 43.2968 29.0445C45.689 29.0326 47.1812 27.8006 47.3726 26.141Z" fill="#101828"/>
+                  <path d="M51.4423 23.8056C51.8041 22.0862 52.9793 21.3027 54.2801 21.3027C55.8828 21.3027 56.1699 22.4301 55.9127 23.6142L54.8123 28.7844H56.8158L57.9042 23.8026C58.278 22.0862 59.3994 21.3027 60.7031 21.3027C62.0069 21.3027 62.4405 22.0174 62.4405 22.8995C62.4384 23.1403 62.4093 23.38 62.3537 23.6142L61.2533 28.7844H63.2688L64.414 23.4767C64.486 23.1608 64.5212 22.8377 64.5187 22.5138C64.5187 20.6897 63.2777 19.398 61.3131 19.398C60.6341 19.3789 59.9597 19.5163 59.3422 19.7994C58.7247 20.0825 58.1805 20.5037 57.7517 21.0306C57.2554 20.0289 56.2566 19.398 54.8781 19.398C54.3604 19.3829 53.8456 19.4792 53.3684 19.6804C52.8911 19.8816 52.4627 20.183 52.1121 20.5641L52.3125 19.6402H50.315L48.3593 28.7844H50.3718L51.4423 23.8056Z" fill="#101828"/>
+                  <path d="M69.8264 29.0385C70.3184 29.0502 70.8077 28.9625 71.265 28.7806C71.7223 28.5987 72.1382 28.3264 72.4877 27.98L72.3173 28.7903H74.2968L76.2315 19.6372H74.237L73.9978 20.7256C73.4655 19.9332 72.5356 19.4039 71.0763 19.4069C68.0861 19.4069 65.8822 21.9845 65.8822 24.8851C65.8822 27.2892 67.5807 29.0385 69.8264 29.0385ZM71.0404 21.2788C72.6641 21.2788 73.5881 22.5377 73.3878 24.2093C73.1964 25.8808 71.9375 27.1397 70.3138 27.1307C68.7768 27.1307 67.9216 26.0423 67.9216 24.6488C67.9276 22.8188 69.2642 21.2788 71.0404 21.2788Z" fill="#101828"/>
+                  <path d="M79.5776 23.8056C79.9394 22.0862 81.1176 21.3027 82.4124 21.3027C82.8702 21.293 83.3223 21.4055 83.7221 21.6287L84.1647 19.5953C83.7922 19.472 83.4028 19.4074 83.0104 19.4039C82.4943 19.3903 81.9812 19.4874 81.5057 19.6885C81.0301 19.8897 80.6031 20.1903 80.2534 20.5701L80.4538 19.6461H78.4563L76.5096 28.7844H78.522L79.5776 23.8056Z" fill="#101828"/>
+                  <path d="M88.8205 21.4612H92.2234L92.6151 19.6461H89.2062L89.8043 16.8742H87.7799L87.1818 19.6461H85.4385L85.0468 21.4582H86.808L85.9977 25.2858C85.4923 27.66 86.6346 29.0266 88.9371 29.0266C89.9104 29.0277 90.8601 28.7268 91.6552 28.1654L90.821 26.6254C90.3267 26.9521 89.7506 27.1334 89.1584 27.1487C88.2613 27.1487 87.726 26.5835 87.9952 25.3276L88.8205 21.4612Z" fill="#101828"/>
+                  <path d="M27.3528 1.31588C27.4224 1.08986 27.411 0.846651 27.3206 0.628116C27.2303 0.40958 27.0665 0.22939 26.8576 0.11856C26.6487 0.00773099 26.4077 -0.0268033 26.176 0.0209017C25.9444 0.0686067 25.7367 0.195567 25.5886 0.379928L2.90747 28.4644H18.9502L15.1675 46.7887C15.1233 47.0155 15.1576 47.2507 15.265 47.4554C15.3723 47.6601 15.5461 47.8221 15.7579 47.9148C15.9696 48.0074 16.2066 48.0251 16.4298 47.965C16.653 47.9049 16.849 47.7705 16.9856 47.5841L36.9186 19.5833H22.1498C24.4792 11.6651 27.3528 1.31588 27.3528 1.31588Z" fill="#F5B731"/>
+                </g>
+              </g>
+              <defs>
+                <clipPath id="clip0_welcome">
+                  <rect width="95.5224" height="64.432" rx="2.432" fill="white"/>
+                </clipPath>
+                <clipPath id="clip1_welcome">
+                  <rect x="2.90747" width="89.7076" height="48" rx="2.3922" fill="white"/>
+                </clipPath>
+              </defs>
+            </svg>
+          </div>
+          <h1>Platform Router</h1>
+          <p class="welcome-subtitle">Connected to 65 platforms via MCP • Agents ready</p>
+          
+          <div class="quick-actions">
+            <button class="quick-action" data-prompt="Query Salesforce for all enterprise accounts with pending renewals">
+              <div class="action-icon salesforce-icon">
+                <svg width="28" height="20" viewBox="0 0 50 34" fill="none" aria-hidden="true">
+                  <path d="M20.8 6.4c1.7-1.8 4.1-2.9 6.7-2.9 3.2 0 6.1 1.7 7.7 4.2 1.4-.6 2.9-.9 4.5-.9 6.1 0 11 4.9 11 11s-4.9 11-11 11c-.6 0-1.2-.1-1.8-.2-1.4 2.3-3.9 3.8-6.8 3.8-1.5 0-2.8-.4-4-1.1-1.5 2.6-4.3 4.4-7.5 4.4-3.8 0-7-2.4-8.2-5.8-.5.1-1 .1-1.5.1C4 30 0 26 0 21s4-9 9-9c.8 0 1.6.1 2.3.3 1.5-3.4 4.9-5.7 8.8-5.7.3 0 .5 0 .7.1v-.3z" fill="#00A1E0"/>
+                </svg>
+              </div>
+              <span>Query Salesforce accounts</span>
+            </button>
+            <button class="quick-action" data-prompt="Send a Slack notification to #energy-alerts about today's grid status">
+              <div class="action-icon slack-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52z" fill="#E01E5A"/>
+                  <path d="M6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313z" fill="#E01E5A"/>
+                  <path d="M8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834z" fill="#36C5F0"/>
+                  <path d="M8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312z" fill="#36C5F0"/>
+                  <path d="M18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834z" fill="#2EB67D"/>
+                  <path d="M17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312z" fill="#2EB67D"/>
+                  <path d="M15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52z" fill="#ECB22E"/>
+                  <path d="M15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z" fill="#ECB22E"/>
+                </svg>
+              </div>
+              <span>Send Slack notification</span>
+            </button>
+            <button class="quick-action" data-prompt="Show me the status of all 65 connected platforms">
+              <div class="action-icon router-icon">
+                <svg width="36" height="48" viewBox="0 0 36 48" fill="none" aria-hidden="true">
+                  <path d="M27.3528 1.31588C27.4224 1.08986 27.411 0.846651 27.3206 0.628116C27.2303 0.40958 27.0665 0.22939 26.8576 0.11856C26.6487 0.00773099 26.4077 -0.0268033 26.176 0.0209017C25.9444 0.0686067 25.7367 0.195567 25.5886 0.379928L2.90747 28.4644H18.9502L15.1675 46.7887C15.1233 47.0155 15.1576 47.2507 15.265 47.4554C15.3723 47.6601 15.5461 47.8221 15.7579 47.9148C15.9696 48.0074 16.2066 48.0251 16.4298 47.965C16.653 47.9049 16.849 47.7705 16.9856 47.5841L36.9186 19.5833H22.1498C24.4792 11.6651 27.3528 1.31588 27.3528 1.31588Z" fill="#F5B731"/>
+                </svg>
+              </div>
+              <span>Check platform status</span>
+            </button>
+            <button class="quick-action" data-prompt="Automate: When grid load exceeds 85%, notify team via Slack and create a case in Salesforce">
+              <div class="action-icon automation-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                </svg>
+              </div>
+              <span>Create automation workflow</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Messages will be inserted here -->
+        <div class="messages" id="messages"></div>
+      </div>
+
+      <!-- Input Area -->
+      <div class="input-area">
+        <div class="input-container">
+          <button class="attach-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/>
+            </svg>
+          </button>
+          <textarea 
+            id="messageInput" 
+            placeholder="Message Smart Energy Router..." 
+            rows="1"
+            autofocus
+          ></textarea>
+          <button class="send-btn" id="sendBtn" disabled>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 19V5M5 12l7-7 7 7"/>
+            </svg>
+          </button>
+        </div>
+        <p class="input-disclaimer">Smart Energy Router can make mistakes. Verify important platform operations.</p>
+      </div>
+    </main>
+
+    <!-- Right Panel - Salesforce Lightning UI -->
+    <aside class="right-panel">
+      <!-- Salesforce Navy Navigation -->
+      <nav class="sf-nav">
+        <div class="sf-nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Home</span>
+        </div>
+        <div class="sf-nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Contacts</span>
+        </div>
+        <div class="sf-nav-item active">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span>Accounts</span>
+        </div>
+        <div class="sf-nav-divider"></div>
+        <div class="sf-nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          <span>Sales</span>
+        </div>
+        <div class="sf-nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span>Service</span>
+        </div>
+        <div class="sf-nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          <span>Marketing</span>
+        </div>
+        <div class="sf-nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span>Commerce</span>
+        </div>
+        <div class="sf-nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Your Acc...</span>
+        </div>
+        <div class="sf-nav-divider"></div>
+        <div class="sf-nav-item">
+          <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="1.5"/><circle cx="6" cy="12" r="1.5"/><circle cx="18" cy="12" r="1.5"/></svg>
+          <span>More</span>
+        </div>
+      </nav>
+
+      <!-- Salesforce Content -->
+      <div class="sf-content">
+        <!-- SF Header with Logo -->
+        <div class="sf-header">
+          <div class="sf-logo-row">
+            <svg width="40" height="28" viewBox="0 0 50 34" fill="none">
+              <path d="M20.8 6.4c1.7-1.8 4.1-2.9 6.7-2.9 3.2 0 6.1 1.7 7.7 4.2 1.4-.6 2.9-.9 4.5-.9 6.1 0 11 4.9 11 11s-4.9 11-11 11c-.6 0-1.2-.1-1.8-.2-1.4 2.3-3.9 3.8-6.8 3.8-1.5 0-2.8-.4-4-1.1-1.5 2.6-4.3 4.4-7.5 4.4-3.8 0-7-2.4-8.2-5.8-.5.1-1 .1-1.5.1C4 30 0 26 0 21s4-9 9-9c.8 0 1.6.1 2.3.3 1.5-3.4 4.9-5.7 8.8-5.7.3 0 .5 0 .7.1v-.3z" fill="#00A1E0"/>
+            </svg>
+          </div>
+          <div class="sf-page-title">Accounts</div>
+          <div class="sf-breadcrumb">
+            <a href="#">Accounts</a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+
+        <!-- SF Cards -->
+        <div class="sf-cards">
+          <!-- Contacts Related List -->
+          <div class="panel-section">
+        <div class="panel-section-header">
+          <div class="sf-section-icon contacts">
+            <svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/></svg>
+          </div>
+          <span class="panel-section-title">Contacts</span>
+          <span class="count">(1)</span>
+          <button class="sf-dropdown-btn">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+        </div>
+        <div class="record-list">
+          <div class="record-item">
+            <div class="sf-record-avatar" style="background: #9B59B6;">
+              <svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/></svg>
+            </div>
+            <div class="record-details">
+              <div class="record-name">Lauren Bailey</div>
+              <div class="sf-field-row">
+                <span class="sf-field-label">Title:</span>
+                <span class="sf-field-value">Director of Sales</span>
+              </div>
+              <div class="sf-field-row">
+                <span class="sf-field-label">Email:</span>
+                <span class="sf-field-value link">lbailey@omega.com</span>
+              </div>
+              <div class="sf-field-row">
+                <span class="sf-field-label">Phone:</span>
+                <span class="sf-field-value link">(214) 279-8164</span>
+              </div>
+            </div>
+            <button class="sf-dropdown-btn">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="sf-view-all">View All</div>
+      </div>
+
+          <!-- Opportunities Related List -->
+      <div class="panel-section">
+        <div class="panel-section-header">
+          <div class="sf-section-icon opportunities">
+            <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="8"/><path d="M9 12l2 2 4-4" stroke="white" stroke-width="2" fill="none"/></svg>
+          </div>
+          <span class="panel-section-title">Opportunities</span>
+          <span class="count">(1)</span>
+          <button class="sf-dropdown-btn">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+        </div>
+        <div class="record-list">
+          <div class="record-item">
+            <div class="record-details">
+              <div class="record-name">Omega - New Business Oppotunity</div>
+              <div class="sf-field-row">
+                <span class="sf-field-label">Stage:</span>
+                <span class="sf-field-value">Meet & Present</span>
+              </div>
+              <div class="sf-field-row">
+                <span class="sf-field-label">Amount:</span>
+                <span class="sf-field-value">$10,000.00</span>
+              </div>
+              <div class="sf-field-row">
+                <span class="sf-field-label">Close Date:</span>
+                <span class="sf-field-value">6/26/2024</span>
+              </div>
+            </div>
+            <button class="sf-dropdown-btn">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="sf-view-all">View All</div>
+      </div>
+
+          <!-- Cases Related List -->
+      <div class="panel-section">
+        <div class="panel-section-header">
+          <div class="sf-section-icon cases">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 7h-4V5c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2zM10 5h4v2h-4V5z"/></svg>
+          </div>
+          <span class="panel-section-title">Cases</span>
+          <span class="count">(1)</span>
+          <button class="sf-dropdown-btn">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+        </div>
+        <div class="record-list">
+          <div class="record-item">
+            <div class="record-details">
+              <div class="record-name">00001015</div>
+              <div class="sf-field-row">
+                <span class="sf-field-label">Contact Name:</span>
+                <span class="sf-field-value link">Lauren Bailey</span>
+              </div>
+              <div class="sf-field-row">
+                <span class="sf-field-label">Subject:</span>
+                <span class="sf-field-value link">Password reset issue</span>
+              </div>
+              <div class="sf-field-row">
+                <span class="sf-field-label">Priority:</span>
+                <span class="sf-field-value">Medium</span>
+              </div>
+            </div>
+            <button class="sf-dropdown-btn">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="sf-view-all">View All</div>
+      </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Platform Modal -->
+  <div class="modal-overlay" id="platformModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Connected Platforms</h2>
+        <span class="platform-total">65 Active</span>
+        <button class="modal-close" id="closePlatformModal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/>
+          <path d="M21 21l-4.35-4.35"/>
+        </svg>
+        <input type="text" placeholder="Search platforms..." id="platformSearch">
+      </div>
+      <div class="platform-categories">
+        <button class="category-btn active">All</button>
+        <button class="category-btn">CRM</button>
+        <button class="category-btn">Analytics</button>
+        <button class="category-btn">Operations</button>
+        <button class="category-btn">Finance</button>
+        <button class="category-btn">IoT</button>
+      </div>
+      <div class="platforms-grid" id="platformsGrid">
+        <!-- Platforms will be populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Salesforce Modal -->
+  <div class="modal-overlay" id="salesforceModal">
+    <div class="modal integration-modal">
+      <div class="modal-header">
+        <div class="integration-header-icon salesforce">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M10.006 5.17a4.175 4.175 0 0 1 3.058-1.345c1.473 0 2.78.77 3.525 1.935a5.042 5.042 0 0 1 1.9-.374c2.783 0 5.04 2.274 5.04 5.08 0 2.805-2.257 5.08-5.04 5.08-.262 0-.52-.021-.772-.062a3.897 3.897 0 0 1-3.27 1.782 3.878 3.878 0 0 1-1.885-.49 4.515 4.515 0 0 1-4.09 2.634c-2.356 0-4.313-1.808-4.528-4.117a4.268 4.268 0 0 1-.67.053C1.25 15.346-.5 13.583-.5 11.413c0-2.168 1.75-3.93 3.915-3.93.35 0 .69.046 1.013.133a4.62 4.62 0 0 1 5.578-2.446z"/>
+          </svg>
+        </div>
+        <div>
+          <h2>Salesforce Integration</h2>
+          <span class="integration-status connected">Connected</span>
+        </div>
+        <button class="modal-close" id="closeSalesforceModal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="integration-stats">
+        <div class="stat-card">
+          <span class="stat-value">12,847</span>
+          <span class="stat-label">Total Accounts</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">3,291</span>
+          <span class="stat-label">Open Opportunities</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">847</span>
+          <span class="stat-label">Active Cases</span>
+        </div>
+      </div>
+      <div class="integration-actions">
+        <h3>Quick Actions</h3>
+        <div class="action-list">
+          <button class="action-item" data-prompt="Query all Salesforce accounts with contract value over $100k">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="M21 21l-4.35-4.35"/>
+            </svg>
+            <span>Query high-value accounts</span>
+          </button>
+          <button class="action-item" data-prompt="Create a new case in Salesforce for grid maintenance request">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 5v14M5 12h14"/>
+            </svg>
+            <span>Create new case</span>
+          </button>
+          <button class="action-item" data-prompt="Sync customer energy usage data to Salesforce">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M23 4v6h-6M1 20v-6h6"/>
+              <path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/>
+            </svg>
+            <span>Sync energy data</span>
+          </button>
+          <button class="action-item" data-prompt="Generate Salesforce report on Q4 renewable energy contracts">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+              <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>
+            </svg>
+            <span>Generate Q4 report</span>
+          </button>
+        </div>
+      </div>
+      <div class="recent-activity">
+        <h3>Recent Activity</h3>
+        <div class="activity-list">
+          <div class="activity-item">
+            <div class="activity-dot"></div>
+            <div class="activity-content">
+              <span class="activity-text">Account sync completed</span>
+              <span class="activity-time">2 min ago</span>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot"></div>
+            <div class="activity-content">
+              <span class="activity-text">New opportunity created: GridMax Corp</span>
+              <span class="activity-time">15 min ago</span>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot"></div>
+            <div class="activity-content">
+              <span class="activity-text">Case #4521 resolved automatically</span>
+              <span class="activity-time">1 hour ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slack Modal -->
+  <div class="modal-overlay" id="slackModal">
+    <div class="modal integration-modal">
+      <div class="modal-header">
+        <div class="integration-header-icon slack">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/>
+          </svg>
+        </div>
+        <div>
+          <h2>Slack Integration</h2>
+          <span class="integration-status connected">Connected</span>
+        </div>
+        <button class="modal-close" id="closeSlackModal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="integration-stats">
+        <div class="stat-card">
+          <span class="stat-value">24</span>
+          <span class="stat-label">Connected Channels</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">1,247</span>
+          <span class="stat-label">Messages Today</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">89</span>
+          <span class="stat-label">Automated Alerts</span>
+        </div>
+      </div>
+      <div class="integration-actions">
+        <h3>Quick Actions</h3>
+        <div class="action-list">
+          <button class="action-item" data-prompt="Send a Slack message to #grid-operations about current load status">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+            </svg>
+            <span>Send to #grid-operations</span>
+          </button>
+          <button class="action-item" data-prompt="Post daily energy summary to #executive-updates channel">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+            </svg>
+            <span>Post executive summary</span>
+          </button>
+          <button class="action-item" data-prompt="Set up Slack alert for when grid load exceeds 90%">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+              <path d="M13.73 21a2 2 0 01-3.46 0"/>
+            </svg>
+            <span>Configure load alerts</span>
+          </button>
+          <button class="action-item" data-prompt="Create Slack workflow for outage notifications">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
+            </svg>
+            <span>Create outage workflow</span>
+          </button>
+        </div>
+      </div>
+      <div class="slack-channels">
+        <h3>Active Channels</h3>
+        <div class="channel-list">
+          <div class="channel-item">
+            <span class="channel-hash">#</span>
+            <span class="channel-name">grid-operations</span>
+            <span class="channel-members">142 members</span>
+          </div>
+          <div class="channel-item">
+            <span class="channel-hash">#</span>
+            <span class="channel-name">energy-alerts</span>
+            <span class="channel-members">89 members</span>
+          </div>
+          <div class="channel-item">
+            <span class="channel-hash">#</span>
+            <span class="channel-name">executive-updates</span>
+            <span class="channel-members">24 members</span>
+          </div>
+          <div class="channel-item">
+            <span class="channel-hash">#</span>
+            <span class="channel-name">customer-success</span>
+            <span class="channel-members">67 members</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
